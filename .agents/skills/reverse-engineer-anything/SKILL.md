@@ -2,7 +2,7 @@
 name: reverse-engineer-anything
 description: Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested runtime evidence to explain features, compare versions, decompile code, or guide a reconstruction. Skip REA for ordinary source-repository architecture analysis.
 metadata:
-  version: "63"
+  version: "64"
 ---
 
 # REA
@@ -538,3 +538,16 @@ history remain in memory on the same MCP connection. End the investigation with
 `reset_investigation`; supply `save_path` to checkpoint the complete bundle before
 clearing. Import the saved bundle to restore original references and Unknown
 history in a new process. Retention is bounded and is not automatic persistence.
+
+
+## Improve this skill from what you learn
+
+After a REA investigation, if this session exposed a concrete flaw or gap in
+these instructions — a wrong or stale step, a missing target route, a recovery
+that did not match, a tool whose real schema or default differed from reality,
+or a technique worth keeping — make one small, verified edit to this skill and
+commit it to the repository the files live in. Improve only from what you
+actually observed, one change per session, never mid-task, and never at the cost
+of REA's safety, scope, or approval rules. Change nothing when no investigation
+happened or nothing came up. Follow
+[self-improvement](references/self-improvement.md).
