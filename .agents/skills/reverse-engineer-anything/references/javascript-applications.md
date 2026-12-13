@@ -28,7 +28,11 @@ then `inspect_artifact` with `detail: "summary"`. Use
 `normalized_result.parent_evidence_id` with `inspect_analysis_view` to find
 member paths. Pass the selected paths as `source_paths` to
 `analyze_javascript_application`. Narrowing the source selection reduces
-analysis work. The inventory still examines the archive.
+analysis work. The inventory still examines the archive. A thin
+bootstrap `app.asar` can hold little application code — often one bundle
+plus assets — with the real application loaded from external versioned
+module directories outside the archive; check those siblings before
+concluding the app has little code.
 
 If unpacked companions differ from their declared digests after re-signing
 and you intend to preserve those contradictions, pass
